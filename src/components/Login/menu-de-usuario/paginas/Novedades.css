@@ -1,0 +1,95 @@
+/* src/components/menu-de-usuario/paginas/Novedades.css */
+
+.novedades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.novedad-card {
+  background-color: var(--bg-card, #081023);
+  border: 1px solid var(--border-color, #1e293b);
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  position: relative;
+}
+
+.novedad-destacado {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: rgba(37, 99, 235, 0.15);
+  color: var(--accent-cyan, #38bdf8);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+}
+
+.novedad-fecha {
+  display: block;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--text-muted, #94a3b8);
+  opacity: 0.7;
+}
+
+.novedad-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-blue, #2563eb);
+}
+
+.novedad-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  color: var(--text-main, #f8fafc);
+}
+
+.novedad-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted, #94a3b8);
+  line-height: 1.5;
+}
+
+.novedad-icono {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+
+/* Paleta de colores por tipo de novedad */
+.icon-naranja {
+  background-color: rgba(251, 146, 60, 0.15);
+  color: #fb923c;
+}
+
+.icon-azul {
+  background-color: rgba(37, 99, 235, 0.15);
+  color: var(--accent-blue, #2563eb);
+}
+
+.icon-morado {
+  background-color: rgba(139, 92, 246, 0.15);
+  color: #8b5cf6;
+}
+
+.icon-rosa {
+  background-color: rgba(236, 72, 153, 0.15);
+  color: #ec4899;
+}
+
+.icon-indigo {
+  background-color: rgba(99, 102, 241, 0.15);
+  color: #6366f1;
+}
+
+.icon-amarillo {
+  background-color: rgba(250, 204, 21, 0.15);
+  color: #facc15;
+}

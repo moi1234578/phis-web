@@ -1,0 +1,68 @@
+/* src/components/menu-de-usuario/paginas/Estadisticas.css */
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stats-card {
+  background-color: var(--bg-card, #081023);
+  border: 1px solid var(--border-color, #1e293b);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stats-card-icono {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: rgba(37, 99, 235, 0.15);
+  color: var(--accent-blue, #2563eb);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.stats-card-valor {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-main, #f8fafc);
+}
+
+.stats-card-label {
+  display: block;
+  font-size: 12px;
+  color: var(--text-muted, #94a3b8);
+  margin-top: 2px;
+}
+
+.stats-graficas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.stats-grafica-card {
+  background-color: var(--bg-card, #081023);
+  border: 1px solid var(--border-color, #1e293b);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.stats-grafica-card h3 {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  color: var(--text-main, #f8fafc);
+}
+
+@media (max-width: 768px) {
+  .stats-cards {
+    grid-template-columns: 1fr;
+  }
+}

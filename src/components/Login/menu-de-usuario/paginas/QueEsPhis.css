@@ -1,0 +1,318 @@
+.que-es-phis {
+  width: 100%;
+  color: #f8fafc;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.que-es-phis-header {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 70px;
+}
+
+.que-es-phis-tag,
+.que-es-phis-section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.que-es-phis-header h1 {
+  margin: 18px 0 15px;
+  font-size: 46px;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.que-es-phis-header p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #94a3b8;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* =========================
+   INTRODUCCIÓN
+========================= */
+
+.que-es-phis-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto 100px;
+}
+
+.que-es-phis-intro-text h2 {
+  margin: 15px 0 22px;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.que-es-phis-intro-text h2 span {
+  color: #38bdf8;
+}
+
+.que-es-phis-intro-text p {
+  color: #94a3b8;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   VISUAL
+========================= */
+
+.que-es-phis-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.phis-visual-card {
+  width: 100%;
+  max-width: 390px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+  background: #081023;
+  border: 1px solid #1e293b;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.phis-visual-icon {
+  width: 82px;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  color: #fff;
+  background: #2563eb;
+}
+
+.phis-visual-card h3 {
+  margin: 0 0 10px;
+  font-size: 27px;
+}
+
+.phis-visual-card p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.que-es-phis-section {
+  max-width: 1100px;
+  margin: 0 auto 100px;
+}
+
+.que-es-phis-section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 40px;
+}
+
+.que-es-phis-section-heading h2 {
+  margin: 14px 0;
+  font-size: 32px;
+}
+
+.que-es-phis-section-heading p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.que-es-phis-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.que-es-phis-card {
+  padding: 28px;
+  background: #081023;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.que-es-phis-card:hover {
+  transform: translateY(-3px);
+  border-color: #2563eb;
+}
+
+.que-es-phis-card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  border-radius: 12px;
+}
+
+.icon-blue {
+  color: #38bdf8;
+  background: rgba(37, 99, 235, 0.15);
+}
+
+.icon-purple {
+  color: #a78bfa;
+  background: rgba(124, 58, 237, 0.15);
+}
+
+.icon-cyan {
+  color: #22d3ee;
+  background: rgba(8, 145, 178, 0.15);
+}
+
+.que-es-phis-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.que-es-phis-card p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+/* =========================
+   BENEFICIOS
+========================= */
+
+.que-es-phis-beneficios {
+  max-width: 1100px;
+  margin: 0 auto 100px;
+}
+
+.que-es-phis-beneficios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.que-es-phis-beneficio {
+  display: flex;
+  gap: 15px;
+  padding: 24px;
+  background: #081023;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+}
+
+.que-es-phis-beneficio > svg {
+  flex-shrink: 0;
+  color: #38bdf8;
+}
+
+.que-es-phis-beneficio h3 {
+  margin: 0 0 7px;
+  font-size: 17px;
+}
+
+.que-es-phis-beneficio p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* =========================
+   CTA
+========================= */
+
+.que-es-phis-cta {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 55px 30px;
+  text-align: center;
+  background: #081023;
+  border: 1px solid #1e293b;
+  border-radius: 18px;
+}
+
+.que-es-phis-cta > svg {
+  color: #38bdf8;
+}
+
+.que-es-phis-cta h2 {
+  margin: 15px 0 10px;
+  font-size: 28px;
+}
+
+.que-es-phis-cta p {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.que-es-phis-cta-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 20px;
+  color: white;
+  background: #2563eb;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.que-es-phis-cta-button:hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .que-es-phis-intro {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .que-es-phis-grid,
+  .que-es-phis-beneficios-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .que-es-phis-header h1 {
+    font-size: 36px;
+  }
+
+  .que-es-phis-intro-text h2 {
+    font-size: 28px;
+  }
+
+  .que-es-phis-section-heading h2 {
+    font-size: 27px;
+  }
+}

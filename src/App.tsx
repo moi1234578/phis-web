@@ -14,7 +14,7 @@ import MiCuenta from "./components/Login/menu-de-usuario/paginas/MiCuenta";
 import Planes from "./components/Login/menu-de-usuario/paginas/Planes";
 import Configuraciones from "./components/Login/menu-de-usuario/paginas/Configuraciones";
 import Estadisticas from "./components/Login/menu-de-usuario/paginas/Estadisticas";
-
+import QueEsPhis from "./components/Login/menu-de-usuario/paginas/QueEsPhis";
 // ESTRUCTURAS DE DATOS ESTÁTICAS (MOCK DATA)
 const FEATURES = [
   { icon: '🎙️', title: 'Control por Voz', description: 'Navega tu sistema operativo completo con comandos de voz naturales. Sin teclado, sin mouse.' },
@@ -310,7 +310,8 @@ export default function App() {
       <Routes>
         {/* Sitio público: landing / login / register, todo en un solo componente */}
         <Route path="/" element={<SitioPrincipal />} />
-
+    {/* Que es phis */}
+<Route path="/que-es-phis" element={<QueEsPhis />} />
         {/* Portal de usuario: comparte el Layout (Sidebar + Topbar) en todas sus rutas */}
         <Route path="/portal" element={<Layout />}>
           {/* /portal solo → redirige automáticamente a /portal/novedades */}
